@@ -59,7 +59,9 @@ details>summary{cursor:pointer;font-weight:600;font-size:13.5px;padding:4px 0}tr
 .ov{position:fixed;inset:0;background:rgba(6,14,36,.55);display:flex;align-items:center;justify-content:center;z-index:2000;padding:20px}.ov .card{width:min(680px,100%);max-height:90vh;overflow:auto;margin:0}
 #toast{position:fixed;bottom:22px;left:50%;transform:translateX(-50%);background:#0B1736;color:#fff;border:1px solid #2B437A;padding:10px 16px;border-radius:10px;opacity:0;transition:opacity .25s;pointer-events:none;z-index:3000;max-width:80vw}#toast.on{opacity:1}
 #upd{display:none;align-items:center;gap:12px;background:var(--blbg);border-radius:12px;padding:10px 16px;margin-bottom:16px}#upd.on{display:flex}
-#map{height:max(420px,calc(100vh - 210px));border-radius:14px;border:1px solid var(--line);background:var(--fill);z-index:0}
+.live{display:flex;gap:10px 26px;align-items:center;flex-wrap:wrap;background:#0B1736;color:#fff;border-radius:14px;padding:14px 20px;margin-bottom:12px}.live small{display:block;color:#A9BCDD;font-size:12.5px}.live b{font-family:Barlow;font-weight:600;font-size:21px;font-variant-numeric:tabular-nums}.live .rt{min-width:190px}.live .why{color:#A9BCDD}.live .pg{flex-basis:100%;height:6px;border-radius:9px;background:#24375F;overflow:hidden}.live .pg i{display:block;height:100%;background:var(--sky)}
+.me{width:34px;height:34px;transition:transform .8s linear}
+#map{height:max(420px,calc(100vh - 300px));border-radius:14px;border:1px solid var(--line);background:var(--fill);z-index:0}
 .leaflet-container{font:inherit}
 .empty{padding:22px;text-align:center;color:var(--mute)}
 @media (max-width:860px){body{flex-direction:column}aside{width:100%;flex-direction:row;align-items:center;padding:8px 12px;overflow:auto}aside img{width:110px;margin:0 8px 0 0}nav{display:flex}.link{display:none}main{padding:16px}}
@@ -70,7 +72,7 @@ details>summary{cursor:pointer;font-weight:600;font-size:13.5px;padding:4px 0}tr
 <aside><img src="img/logo-dark.png" alt="Ember Pharma"><nav id="nav" aria-label="Main"></nav><div class="link" id="linkBox"></div></aside>
 <main>
   <div id="upd"><b id="updT"></b><span class="sp"></span><button data-restartnow>Restart now</button></div>
-  <div class="top"><h1 id="title"></h1><span class="sp"></span><button class="ghost" id="xpPill"></button><select id="acSel" style="width:auto;max-width:300px" aria-label="Aircraft"></select></div>
+  <div class="top"><h1 id="title"></h1><span class="sp"></span><button class="ghost" id="xpPill"></button><select id="hubSel" aria-label="Warehouse" style="width:auto"></select><select id="acSel" style="width:auto;max-width:300px" aria-label="Aircraft"></select></div>
   <div id="panes"></div>
 </main>
 <div id="toast" role="status"></div><div id="modal"></div>

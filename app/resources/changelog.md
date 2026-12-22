@@ -1,5 +1,15 @@
 # Changelog
 
+## 0.03
+
+- **Basel warehouse.** A second warehouse beside Novartis, already stocked and with its own stock levels, lorries and space. Choose the warehouse at the top of the window or when you plan a run. Orders show when the other one is nearer.
+- **Novartis medicines.** Four new products from the plant at Stein, near Basel. They're cheaper to restock in Basel, with no long lorry trip.
+- **Fly stock between warehouses,** or open more of them at any airport.
+- **Live map.** Your aircraft moves on the map with its heading, its track and the route ahead. Above it are altitude, speed, climb, distance to go, arrival time and progress. It follows you, or shows the whole route.
+- **Flights complete themselves.** The app measures your landing rate at touchdown and completes the leg once you've slowed below 40 knots. A touch-and-go doesn't count, and a bounce counts as its hardest touch. You can choose to wait until you've parked instead, in Settings.
+- **Joins mid-flight.** Open the app or book the trip after take-off and it still picks up the leg.
+- Finished flights keep their real track on the map.
+
 ## 0.02
 
 - **Exact products.** The warehouse now holds 73 named products with their pack sizes, such as morphine 10 mg/ml in tens or red cells, O RhD negative. Orders, stock levels, deliveries and each flight's load all show them one by one, and Ember bases show what they've used this month.
