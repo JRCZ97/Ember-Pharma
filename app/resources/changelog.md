@@ -1,5 +1,17 @@
 # Changelog
 
+## 0.02
+
+- **Exact products.** The warehouse now holds 73 named products with their pack sizes, such as morphine 10 mg/ml in tens or red cells, O RhD negative. Orders, stock levels, deliveries and each flight's load all show them one by one, and Ember bases show what they've used this month.
+- **Supply runs for other customers.** Hospitals, wholesalers, vaccination services, airlines, cruise lines, offshore and mining companies, charities and more now buy from your warehouse. They pay for the goods with a margin for you, plus the delivery. Repeat customers move up levels and pay more. Put them on the same flight as Ember bases to earn more from each run.
+- **New stock to sell:** vaccines, everyday medicines, cancer medicines and diagnostic tests.
+- **229 Ember forward stores** around the world order from you, along with the main bases. Needs Ember Group Services 1.32, which updates itself.
+- **Many more contracts.** 68 companies with about 270 sites, and 15 kinds of trip. New ones include one-patient medicines, vaccination campaigns, disaster relief, site inspections, launch tours, hospital equipment, plasma collection, flu samples and ingredients between plants.
+- **Thousands of airports.** Contracts and customers can be at any suitable airport in the world. Enter an airport code to ask for work there. You can also filter contracts by type and sort by profit or length.
+- **Bigger warehouse.** Extend it up to five times. Order what an order is missing with one press, and it all comes on one lorry.
+- **Fixed:** progress is now written to a save file as well. Version 0.01 only kept it in the built-in browser. Your existing progress carries over.
+- Five new achievements, and customers on the map.
+
 ## 0.01
 
 - **Ember Pharma is here.** Run a medicines warehouse and fly medicines, vaccines and medical stock.

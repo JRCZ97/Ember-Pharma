@@ -1,10 +1,10 @@
 {
   "applicationId": "uk.co.embergroup.pharma",
-  "version": "1.0.0",
-  "displayVersion": "0.01",
+  "version": "1.1.0",
+  "displayVersion": "0.02",
   "resourcesURL": "https://raw.githubusercontent.com/JRCZ97/Ember-Pharma/main/update/resources.neu",
-  "size": 1767246,
-  "sha256": "b80755e6df2caee4d2b40520a6c148ed0c551ef8d5ae5df1c8f5507ebb6e2d62",
-  "notes": "First release: medicines warehouse, Ember base orders and pharmaceutical contracts",
+  "size": 1820889,
+  "sha256": "5ecd52b321bcedb115fce2f1b7875463a19210abc87cd50987920083951f5bea",
+  "notes": "Exact products, outside customers, 68 companies and thousands of airports",
   "released": "2026-12-22"
 }
