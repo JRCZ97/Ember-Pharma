@@ -1,0 +1,10 @@
+{
+  "applicationId": "uk.co.embergroup.pharma",
+  "version": "1.0.0",
+  "displayVersion": "0.01",
+  "resourcesURL": "https://raw.githubusercontent.com/JRCZ97/Ember-Pharma/main/update/resources.neu",
+  "size": 1767246,
+  "sha256": "b80755e6df2caee4d2b40520a6c148ed0c551ef8d5ae5df1c8f5507ebb6e2d62",
+  "notes": "First release: medicines warehouse, Ember base orders and pharmaceutical contracts",
+  "released": "2026-12-22"
+}

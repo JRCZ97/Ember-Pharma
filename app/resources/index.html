@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ember Pharma</title>
+<link rel="stylesheet" href="vendor/leaflet/leaflet.css">
+<style>
+@font-face{font-family:Inter;src:url(fonts/inter-latin-400-normal.woff2) format("woff2");font-weight:400}
+@font-face{font-family:Inter;src:url(fonts/inter-latin-500-normal.woff2) format("woff2");font-weight:500}
+@font-face{font-family:Inter;src:url(fonts/inter-latin-600-normal.woff2) format("woff2");font-weight:600}
+@font-face{font-family:Inter;src:url(fonts/inter-latin-700-normal.woff2) format("woff2");font-weight:700}
+@font-face{font-family:Barlow;src:url(fonts/barlow-latin-500-normal.woff2) format("woff2");font-weight:500}
+@font-face{font-family:Barlow;src:url(fonts/barlow-latin-600-normal.woff2) format("woff2");font-weight:600}
+@font-face{font-family:Barlow;src:url(fonts/barlow-latin-700-normal.woff2) format("woff2");font-weight:700}
+:root{--navy:#0B1736;--blue:#0D4CA0;--cyan:#0092C7;--sky:#5ACDF5;--ink:#10203F;--mute:#5A6B88;--line:#DBE4EF;--fill:#E9F0F8;--card:#fff;--bg:#F3F7FB;--ok:#12855A;--red:#C8283A;--amber:#A9650A;--okbg:#DDF3EA;--redbg:#FBE6E8;--ambg:#FCEFD9;--blbg:#E1EDFB}
+[data-theme=dark]{--ink:#E6EEFA;--mute:#9BADCB;--line:#24375F;--fill:#1A2B50;--card:#122044;--bg:#0A1430;--blue:#5B9DF0;--cyan:#4CC3EE;--ok:#4FCF9C;--red:#FF8391;--amber:#F0B35B;--okbg:#123D35;--redbg:#45202E;--ambg:#41301A;--blbg:#1B3564}
+*{box-sizing:border-box}html,body{margin:0;height:100%}
+body{font-family:Inter,system-ui,sans-serif;background:var(--bg);color:var(--ink);font-size:14px;line-height:1.5;display:flex}
+h1,h2,h3{font-family:Barlow,Inter,sans-serif;margin:0;line-height:1.2;font-weight:600}
+h1{font-size:28px}h2{font-size:19px}h3{font-size:15px}p{margin:6px 0}
+button{font:inherit;cursor:pointer;border:0;border-radius:9px;padding:8px 14px;background:#0D4CA0;color:#fff;font-weight:600;white-space:nowrap}
+button:hover{filter:brightness(1.08)}button:focus-visible,input:focus-visible,select:focus-visible,[tabindex]:focus-visible{outline:3px solid var(--sky);outline-offset:2px}
+button.ghost{background:var(--fill);color:var(--ink)}button.red{background:var(--redbg);color:var(--red)}button:disabled{opacity:.45;cursor:default;filter:none}
+input,select,textarea{font:inherit;color:var(--ink);background:var(--card);border:1px solid var(--line);border-radius:9px;padding:8px 10px;width:100%}
+input[type=checkbox],input[type=radio]{width:auto;accent-color:#0D4CA0}
+label{display:flex;flex-direction:column;gap:4px;font-size:12.5px;color:var(--mute);font-weight:500}
+label.ck{flex-direction:row;align-items:center;gap:8px;color:var(--ink);font-size:14px}
+aside{width:224px;flex:none;background:linear-gradient(180deg,#0E2350,#081230);color:#fff;display:flex;flex-direction:column;padding:20px 12px 14px;gap:2px;overflow:auto}
+aside img{width:170px;margin:0 8px 20px;display:block}
+nav button{display:flex;align-items:center;width:100%;background:transparent;color:#B9C8E6;text-align:left;padding:9px 12px;font-weight:500}
+nav button.on{background:rgba(90,205,245,.16);color:#fff}nav button i{font-style:normal;margin-left:auto;background:var(--sky);color:#0B1736;border-radius:99px;font-size:11.5px;font-weight:700;padding:0 7px}nav button i.hot{background:#FF7383}
+.link{margin-top:auto;padding:12px;border-radius:12px;background:rgba(255,255,255,.07);font-size:12.5px;color:#C6D3EC}.link b{display:block;color:#fff;font-size:13.5px}
+main{flex:1;overflow:auto;padding:22px 28px 60px;min-width:0}
+.top{display:flex;align-items:center;gap:10px;margin-bottom:18px;flex-wrap:wrap}.sp{flex:1}
+.pane{display:none}.pane.on{display:block}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:18px 20px;margin-bottom:16px}.card>h2{margin-bottom:8px}.card>.row:first-child{margin-bottom:12px}
+.grid{display:grid;gap:16px}.grid>.card{margin:0}.g2{grid-template-columns:repeat(auto-fit,minmax(min(360px,100%),1fr))}.g3{grid-template-columns:repeat(auto-fit,minmax(min(270px,100%),1fr))}.g4{grid-template-columns:repeat(auto-fit,minmax(150px,1fr))}
+.grid+.card,.card+.grid,.grid+.grid{margin-top:16px}
+.stat small{display:block;color:var(--mute);font-size:12.5px}.stat b{font-family:Barlow;font-size:25px;font-weight:600;font-variant-numeric:tabular-nums}
+.why{color:var(--mute);font-size:13px}.ok{color:var(--ok)}.bad{color:var(--red)}.warn{color:var(--amber)}
+.row{display:flex;gap:10px;align-items:center;flex-wrap:wrap}
+table{width:100%;border-collapse:collapse}th{text-align:left;font-size:12.5px;color:var(--mute);font-weight:600;padding:6px 8px;border-bottom:1px solid var(--line)}td{padding:9px 8px;border-bottom:1px solid var(--line);vertical-align:middle}tr:last-child td{border-bottom:0}
+.n{text-align:right;font-variant-numeric:tabular-nums}.scroll{overflow:auto}
+.chip{display:inline-flex;align-items:center;gap:5px;background:var(--fill);border-radius:7px;padding:2px 8px;font-size:12.5px;font-weight:600;white-space:nowrap}
+.chip.ok{background:var(--okbg)}.chip.bad{background:var(--redbg)}.chip.warn{background:var(--ambg)}.chip.blue{background:var(--blbg);color:var(--blue)}
+.bar{height:7px;border-radius:9px;background:var(--fill);overflow:hidden;min-width:70px}.bar i{display:block;height:100%;background:var(--c,var(--cyan))}
+.item{border:1px solid var(--line);border-radius:12px;padding:14px 16px;margin-bottom:10px;background:var(--card)}
+.route{font-family:Barlow;font-weight:600;font-size:18px}.route s{text-decoration:none;color:var(--cyan);padding:0 5px}
+/* honeycomb of medical stores: each cell fills with what is left on the shelves */
+.comb{display:flex;flex-wrap:wrap;gap:8px;padding:6px 0}
+.hx{width:112px;height:126px;position:relative;background:none;padding:0;border-radius:0;color:var(--ink);white-space:normal;clip-path:polygon(50% 0,100% 25%,100% 75%,50% 100%,0 75%,0 25%)}
+.hx .bg{position:absolute;inset:0;background:var(--fill)}.hx .fl{position:absolute;left:0;right:0;bottom:0;background:var(--c);opacity:.34}[data-theme=dark] .hx .fl{opacity:.5}
+.hx .tx{position:relative;display:flex;flex-direction:column;align-items:center;justify-content:center;height:100%;gap:1px;padding:0 8px;line-height:1.15;text-align:center}.hx.lo .bg{background:color-mix(in srgb,var(--c) 20%,var(--card))}.hx b{font-family:Barlow;font-size:18px}.hx small{font-size:11.5px;font-weight:500}
+.legs{list-style:none;margin:10px 0 0;padding:0}.legs li{display:flex;gap:12px;padding:9px 0;border-top:1px solid var(--line);align-items:center;flex-wrap:wrap}.legs .t{min-width:108px;font-family:Barlow;font-weight:600;font-size:16px}.legs .w{flex:1;min-width:200px}
+.pick{display:flex;gap:12px;align-items:flex-start;padding:10px 12px;border:1px solid var(--line);border-radius:10px;margin-bottom:8px;cursor:pointer;color:var(--ink);font-size:14px;flex-direction:row}.pick:has(input:checked){border-color:var(--cyan);background:var(--blbg)}
+.ov{position:fixed;inset:0;background:rgba(6,14,36,.55);display:flex;align-items:center;justify-content:center;z-index:2000;padding:20px}.ov .card{width:min(680px,100%);max-height:90vh;overflow:auto;margin:0}
+#toast{position:fixed;bottom:22px;left:50%;transform:translateX(-50%);background:#0B1736;color:#fff;border:1px solid #2B437A;padding:10px 16px;border-radius:10px;opacity:0;transition:opacity .25s;pointer-events:none;z-index:3000;max-width:80vw}#toast.on{opacity:1}
+#upd{display:none;align-items:center;gap:12px;background:var(--blbg);border-radius:12px;padding:10px 16px;margin-bottom:16px}#upd.on{display:flex}
+#map{height:max(420px,calc(100vh - 210px));border-radius:14px;border:1px solid var(--line);background:var(--fill);z-index:0}
+.leaflet-container{font:inherit}
+.empty{padding:22px;text-align:center;color:var(--mute)}
+@media (max-width:860px){body{flex-direction:column}aside{width:100%;flex-direction:row;align-items:center;padding:8px 12px;overflow:auto}aside img{width:110px;margin:0 8px 0 0}nav{display:flex}.link{display:none}main{padding:16px}}
+@media (prefers-reduced-motion:reduce){*{transition:none!important}}
+</style>
+</head>
+<body>
+<aside><img src="img/logo-dark.png" alt="Ember Pharma"><nav id="nav" aria-label="Main"></nav><div class="link" id="linkBox"></div></aside>
+<main>
+  <div id="upd"><b id="updT"></b><span class="sp"></span><button data-restartnow>Restart now</button></div>
+  <div class="top"><h1 id="title"></h1><span class="sp"></span><button class="ghost" id="xpPill"></button><select id="acSel" style="width:auto;max-width:300px" aria-label="Aircraft"></select></div>
+  <div id="panes"></div>
+</main>
+<div id="toast" role="status"></div><div id="modal"></div>
+<script src="js/neutralino.js"></script>
+<script src="vendor/leaflet/leaflet.js"></script>
+<script src="data/airports.js"></script>
+<script src="data/pharma.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
