@@ -1,10 +1,10 @@
 {
   "applicationId": "uk.co.embergroup.pharma",
-  "version": "1.3.0",
-  "displayVersion": "0.05",
+  "version": "1.4.0",
+  "displayVersion": "0.06",
   "resourcesURL": "https://raw.githubusercontent.com/JRCZ97/Ember-Pharma/main/update/resources.neu",
-  "size": 1902074,
-  "sha256": "31914b15cbc0add47bdcafcb095145c5feb4654871d28e7ab50624d2635473d9",
-  "notes": "New menu, market, clinical trials, crews and printable documents",
+  "size": 1930046,
+  "sha256": "4845a6bf9c594ff380f9f3f62ae7e108267dd4ff26564ce438c914165317e3f3",
+  "notes": "Your own factory, monthly report and tidier crew routes on the map",
   "released": "2026-12-22"
 }

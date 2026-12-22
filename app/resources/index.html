@@ -30,8 +30,8 @@ aside{width:236px;flex:none;background:linear-gradient(180deg,#0F2657,#081230);c
 .brand{display:flex;align-items:center;margin:0 0 10px 6px}.logo{overflow:hidden;flex:1}.logo img{width:158px;display:block}
 #fold{background:none;padding:7px;border-radius:8px;color:#A9BCDD}#fold:hover{background:rgba(255,255,255,.1);color:#fff}#fold svg{width:18px;height:18px;display:block;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
 nav{flex:1;overflow-y:auto;min-height:120px;margin:0 -6px;padding:0 6px;scrollbar-width:thin;scrollbar-color:#2C4377 transparent}
-nav h2{font:500 12px/1 Inter,sans-serif;color:#8FA5CC;margin:15px 0 5px 12px}
-nav button{position:relative;display:flex;align-items:center;gap:11px;width:100%;background:none;color:#C3D0EA;text-align:left;padding:7px 10px 7px 12px;font-weight:500;border-radius:10px;margin-bottom:1px}
+nav h2{font:500 12px/1 Inter,sans-serif;color:#8FA5CC;margin:12px 0 4px 12px}
+nav button{position:relative;display:flex;align-items:center;gap:11px;width:100%;background:none;color:#C3D0EA;text-align:left;padding:6px 10px 6px 12px;font-weight:500;border-radius:10px;margin-bottom:1px}
 nav button svg{width:19px;height:19px;flex:none;fill:none;stroke:#8FA9D6;stroke-width:1.6;stroke-linejoin:round;stroke-linecap:round}
 nav button span{flex:1;overflow:hidden;text-overflow:ellipsis}nav button:hover{background:rgba(255,255,255,.07);color:#fff;filter:none}
 nav button.on{background:linear-gradient(90deg,rgba(0,146,199,.55),rgba(0,146,199,.2));color:#fff;font-weight:600}nav button.on svg{stroke:#fff}
@@ -40,6 +40,7 @@ nav button i{font-style:normal;min-width:22px;text-align:center;background:rgba(
 .mini aside{width:68px;padding-inline:10px}.mini .brand{flex-direction:column;margin:0 0 8px;gap:4px}.mini .logo{width:48px;flex:none}.mini .logo img{width:140px;max-width:none;margin-left:2px}.mini #fold svg{transform:scaleX(-1)}
 .mini nav h2{font-size:0;height:1px;background:rgba(255,255,255,.14);margin:9px 8px}.mini nav button{justify-content:center;padding:9px 0}.mini nav button span,.mini #sideNow{display:none}.mini nav button i{position:absolute;top:2px;right:3px;min-width:17px;font-size:10.5px;padding:0 4px;background:#2B5FA8;color:#fff}.mini nav button i.hot{background:#FF7383;color:#2A0710}
 .mini .link{font-size:0;padding:0;height:34px;display:grid;place-items:center}.mini .link b{font-size:0}.mini .link::before{left:calc(50% - 4.5px);top:12px}.mini .ver{font-size:0;padding:6px 0 0;text-align:center}.mini .ver::after{content:attr(data-v);font-size:11.5px}
+.rep.grid{grid-template-columns:repeat(2,minmax(0,1fr));align-items:start;margin-top:16px}@media (max-width:1180px){.rep.grid{grid-template-columns:minmax(0,1fr)}}.rep td.n,.wide td.n{white-space:nowrap}.ov>.card:has(.wide){max-width:min(980px,94vw);width:100%}.rep .card{margin:0;min-width:0}
 .phs{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;list-style:none;margin:12px 0;padding:0}.phs li{border-top:4px solid var(--line);padding-top:7px}.phs li.on{border-color:var(--cyan)}.phs li.dn{border-color:var(--ok)}.phs small{display:block;color:var(--mute);font-size:12.5px}
 .ver{background:none;border:0;color:#A9BCDD;font-size:12.5px;font-weight:500;text-align:left;padding:8px 12px 0;cursor:pointer;white-space:nowrap}.ver:hover{color:#fff;text-decoration:underline}
 .link{position:relative;flex:none;padding:10px 12px 10px 30px;border-radius:12px;background:rgba(255,255,255,.07);font-size:12.5px;color:#C6D3EC}.link::before{content:"";position:absolute;left:12px;top:15px;width:9px;height:9px;border-radius:50%;background:#7588AE}.link.on::before{background:#4FD89B}.link.old::before{background:#F0B35B}.link b{display:block;color:#fff;font-size:13.5px}
@@ -92,6 +93,6 @@ details>summary{cursor:pointer;font-weight:600;font-size:13.5px;padding:4px 0}tr
 <script src="vendor/leaflet/leaflet.js"></script>
 <script src="data/airports.js"></script>
 <script src="data/pharma.js"></script><script src="data/stock.js"></script><script src="data/more.js"></script>
-<script src="ops.js"></script><script src="app.js"></script>
+<script src="ops.js"></script><script src="works.js"></script><script src="app.js"></script>
 </body>
 </html>

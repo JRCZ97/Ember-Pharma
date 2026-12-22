@@ -1,5 +1,12 @@
 # Changelog
 
+## 0.06
+
+- **Your own factory.** Build one at Manchester, Basel or any other warehouse, with up to four production lines. Choose from 45 medicines, buy each licence once, and make them for roughly half the price. They go straight into your warehouse. Runs carry on while the app is closed, and a line can keep making the same product by itself. Novartis medicines can be made in Basel.
+- **Ingredients** come by road, or cheaper if you fly to Cork, Ljubljana, Hyderabad, Mumbai or North Carolina for them.
+- **Monthly report.** Results by aircraft, crew, customer and route, income and costs, and stock lost to expiry, compared with the month before. Print it or save it as a PDF.
+- **Fixed:** the live map drew every later leg of a crew's trip, so lines ran on past the destination. Crew aircraft now show only the leg they're flying, solid behind them and dashed ahead. Point at one to see where it goes next. On your own trips, later legs are faint.
+
 ## 0.05
 
 - **New menu.** Pages are grouped into work, flying, stock and company, each with its own icon. Numbers stay in view, urgent ones turn red, and flights in the air show at the bottom with their progress. Shrink it to icons with the arrow beside the logo.
