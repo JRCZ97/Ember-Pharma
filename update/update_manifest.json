@@ -1,10 +1,10 @@
 {
   "applicationId": "uk.co.embergroup.pharma",
-  "version": "1.4.0",
-  "displayVersion": "0.06",
+  "version": "1.5.0",
+  "displayVersion": "0.07",
   "resourcesURL": "https://raw.githubusercontent.com/JRCZ97/Ember-Pharma/main/update/resources.neu",
-  "size": 1930046,
-  "sha256": "4845a6bf9c594ff380f9f3f62ae7e108267dd4ff26564ce438c914165317e3f3",
-  "notes": "Your own factory, monthly report and tidier crew routes on the map",
+  "size": 1931232,
+  "sha256": "a5e7d5739e32d55a0a7eab35caf5b63b6f7484ce79c139ef44c760f0cd56aeec",
+  "notes": "0.07: HB-JFQ for Novartis, F-HSAS for Sanofi, Paris Le Bourget warehouse",
   "released": "2026-12-22"
 }

@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.07
+
+- **HB-JFQ** joins the Novartis fleet: a Falcon 8X based at Basel.
+- **F-HSAS** is the first Sanofi aircraft: a Falcon 8X based at Paris Le Bourget. It's mostly offered Sanofi's own contracts.
+- **Paris Le Bourget warehouse.** It opens already stocked, with its own stock levels, lorries and space, like Manchester and Basel.
+
 ## 0.06
 
 - **Your own factory.** Build one at Manchester, Basel or any other warehouse, with up to four production lines. Choose from 45 medicines, buy each licence once, and make them for roughly half the price. They go straight into your warehouse. Runs carry on while the app is closed, and a line can keep making the same product by itself. Novartis medicines can be made in Basel.
