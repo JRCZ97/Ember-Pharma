@@ -1,5 +1,15 @@
 # Changelog
 
+## 0.05
+
+- **New menu.** Pages are grouped into work, flying, stock and company, each with its own icon. Numbers stay in view, urgent ones turn red, and flights in the air show at the bottom with their progress. Shrink it to icons with the arrow beside the logo.
+- **HB-JAA and HB-JAB** join the Novartis fleet: two more Falcon 8X based at Basel.
+- **Market.** Flu waves, outbreaks, factory fires, recalls, strikes and gluts move prices and bring in urgent customer orders. Many are forecast hours ahead, so you can stock up first. Sell what you don't need to wholesalers.
+- **Clinical trials.** Take one new medicine from Phase 1 to approval, for Novartis or another company. Fly the kits out and the blood samples back. How cold and how punctual your flights are decides whether each phase succeeds. An approved medicine pays royalties.
+- **Crews.** Hire pilots to fly your other aircraft in real time. They take contracts or warehouse orders by themselves, or only what you give them. Watch them on the live map. They get delays, rest, promotions and landing rates of their own, and carry on while the app is closed.
+- **Documents.** Print a cargo manifest, a temperature record with a chart, and delivery notes for any trip, or save them as a PDF.
+- Three new achievements.
+
 ## 0.04
 
 - The version number now shows at the bottom of the sidebar on every page. Press it to go to Settings and updates.

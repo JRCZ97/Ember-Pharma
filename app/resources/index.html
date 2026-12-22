@@ -26,12 +26,23 @@ input,select,textarea{font:inherit;color:var(--ink);background:var(--card);borde
 input[type=checkbox],input[type=radio]{width:auto;accent-color:#0D4CA0}
 label{display:flex;flex-direction:column;gap:4px;font-size:12.5px;color:var(--mute);font-weight:500}
 label.ck{flex-direction:row;align-items:center;gap:8px;color:var(--ink);font-size:14px}
-aside{width:224px;flex:none;background:linear-gradient(180deg,#0E2350,#081230);color:#fff;display:flex;flex-direction:column;padding:20px 12px 14px;gap:2px;overflow:auto}
-aside img{width:170px;margin:0 8px 20px;display:block}
-nav button{display:flex;align-items:center;width:100%;background:transparent;color:#B9C8E6;text-align:left;padding:9px 12px;font-weight:500}
-nav button.on{background:rgba(90,205,245,.16);color:#fff}nav button i{font-style:normal;margin-left:auto;background:var(--sky);color:#0B1736;border-radius:99px;font-size:11.5px;font-weight:700;padding:0 7px}nav button i.hot{background:#FF7383}
+aside{width:236px;flex:none;background:linear-gradient(180deg,#0F2657,#081230);color:#fff;display:flex;flex-direction:column;padding:16px 12px 12px;transition:width .18s}
+.brand{display:flex;align-items:center;margin:0 0 10px 6px}.logo{overflow:hidden;flex:1}.logo img{width:158px;display:block}
+#fold{background:none;padding:7px;border-radius:8px;color:#A9BCDD}#fold:hover{background:rgba(255,255,255,.1);color:#fff}#fold svg{width:18px;height:18px;display:block;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+nav{flex:1;overflow-y:auto;min-height:120px;margin:0 -6px;padding:0 6px;scrollbar-width:thin;scrollbar-color:#2C4377 transparent}
+nav h2{font:500 12px/1 Inter,sans-serif;color:#8FA5CC;margin:15px 0 5px 12px}
+nav button{position:relative;display:flex;align-items:center;gap:11px;width:100%;background:none;color:#C3D0EA;text-align:left;padding:7px 10px 7px 12px;font-weight:500;border-radius:10px;margin-bottom:1px}
+nav button svg{width:19px;height:19px;flex:none;fill:none;stroke:#8FA9D6;stroke-width:1.6;stroke-linejoin:round;stroke-linecap:round}
+nav button span{flex:1;overflow:hidden;text-overflow:ellipsis}nav button:hover{background:rgba(255,255,255,.07);color:#fff;filter:none}
+nav button.on{background:linear-gradient(90deg,rgba(0,146,199,.55),rgba(0,146,199,.2));color:#fff;font-weight:600}nav button.on svg{stroke:#fff}
+nav button i{font-style:normal;min-width:22px;text-align:center;background:rgba(255,255,255,.13);color:#E3EBFA;border-radius:99px;font-size:12px;font-weight:600;padding:1px 6px;font-variant-numeric:tabular-nums}nav button.on i{background:rgba(255,255,255,.24);color:#fff}nav button i.hot{background:#FF7383;color:#2A0710}
+#sideNow{display:grid;grid-template-columns:minmax(0,1fr);gap:4px;margin:8px 0}#sideNow button{display:grid;grid-template-columns:auto 1fr auto;gap:0 8px;align-items:baseline;background:rgba(255,255,255,.07);padding:5px 11px 6px;border-radius:10px;font-weight:400;text-align:left}#sideNow b{font-size:13px}#sideNow small{font-size:12px;color:#B9C8E6}#sideNow u{grid-column:1/-1;height:3px;border-radius:9px;background:rgba(255,255,255,.16);margin-top:4px;overflow:hidden}#sideNow s{display:block;height:100%;background:var(--sky)}
+.mini aside{width:68px;padding-inline:10px}.mini .brand{flex-direction:column;margin:0 0 8px;gap:4px}.mini .logo{width:48px;flex:none}.mini .logo img{width:140px;max-width:none;margin-left:2px}.mini #fold svg{transform:scaleX(-1)}
+.mini nav h2{font-size:0;height:1px;background:rgba(255,255,255,.14);margin:9px 8px}.mini nav button{justify-content:center;padding:9px 0}.mini nav button span,.mini #sideNow{display:none}.mini nav button i{position:absolute;top:2px;right:3px;min-width:17px;font-size:10.5px;padding:0 4px;background:#2B5FA8;color:#fff}.mini nav button i.hot{background:#FF7383;color:#2A0710}
+.mini .link{font-size:0;padding:0;height:34px;display:grid;place-items:center}.mini .link b{font-size:0}.mini .link::before{left:calc(50% - 4.5px);top:12px}.mini .ver{font-size:0;padding:6px 0 0;text-align:center}.mini .ver::after{content:attr(data-v);font-size:11.5px}
+.phs{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;list-style:none;margin:12px 0;padding:0}.phs li{border-top:4px solid var(--line);padding-top:7px}.phs li.on{border-color:var(--cyan)}.phs li.dn{border-color:var(--ok)}.phs small{display:block;color:var(--mute);font-size:12.5px}
 .ver{background:none;border:0;color:#A9BCDD;font-size:12.5px;font-weight:500;text-align:left;padding:8px 12px 0;cursor:pointer;white-space:nowrap}.ver:hover{color:#fff;text-decoration:underline}
-.link{margin-top:auto;padding:12px;border-radius:12px;background:rgba(255,255,255,.07);font-size:12.5px;color:#C6D3EC}.link b{display:block;color:#fff;font-size:13.5px}
+.link{position:relative;flex:none;padding:10px 12px 10px 30px;border-radius:12px;background:rgba(255,255,255,.07);font-size:12.5px;color:#C6D3EC}.link::before{content:"";position:absolute;left:12px;top:15px;width:9px;height:9px;border-radius:50%;background:#7588AE}.link.on::before{background:#4FD89B}.link.old::before{background:#F0B35B}.link b{display:block;color:#fff;font-size:13.5px}
 main{flex:1;overflow:auto;padding:22px 28px 60px;min-width:0}
 .top{display:flex;align-items:center;gap:10px;margin-bottom:18px;flex-wrap:wrap}.sp{flex:1}
 .pane{display:none}.pane.on{display:block}
@@ -65,12 +76,12 @@ details>summary{cursor:pointer;font-weight:600;font-size:13.5px;padding:4px 0}tr
 #map{height:max(420px,calc(100vh - 300px));border-radius:14px;border:1px solid var(--line);background:var(--fill);z-index:0}
 .leaflet-container{font:inherit}
 .empty{padding:22px;text-align:center;color:var(--mute)}
-@media (max-width:860px){body{flex-direction:column}aside{width:100%;flex-direction:row;align-items:center;padding:8px 12px;overflow:auto}aside img{width:110px;margin:0 8px 0 0}nav{display:flex}.link{display:none}main{padding:16px}}
+@media (max-width:860px){body{flex-direction:column}aside,.mini aside{width:100%;flex-direction:row;align-items:center;padding:6px 10px;gap:8px}.brand,.mini .brand{margin:0}.logo,.mini .logo{width:42px;flex:none}.logo img,.mini .logo img{width:122px;max-width:none}#fold,.link,.mini .link,#sideNow,nav h2,.mini nav h2{display:none}nav,.mini nav{display:flex;overflow-x:auto;overflow-y:hidden;min-height:0;min-width:0;margin:0;padding:2px}nav button,.mini nav button{width:auto;flex:none;gap:7px;padding:8px 10px;margin:0}main{padding:16px}.ver{padding:0;flex:none}}
 @media (prefers-reduced-motion:reduce){*{transition:none!important}}
 </style>
 </head>
 <body>
-<aside><img src="img/logo-dark.png" alt="Ember Pharma"><nav id="nav" aria-label="Main"></nav><div class="link" id="linkBox"></div><button class="ver" id="ver" data-ver title="Settings and updates"></button></aside>
+<aside><div class="brand"><span class="logo"><img src="img/logo-dark.png" alt="Ember Pharma"></span><button id="fold" data-fold><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14 6l-6 6 6 6M19 6v12"/></svg></button></div><nav id="nav" aria-label="Main"></nav><div id="sideNow"></div><div class="link" id="linkBox"></div><button class="ver" id="ver" data-ver title="Settings and updates"></button></aside>
 <main>
   <div id="upd"><b id="updT"></b><span class="sp"></span><button data-restartnow>Restart now</button></div>
   <div class="top"><h1 id="title"></h1><span class="sp"></span><button class="ghost" id="xpPill"></button><select id="hubSel" aria-label="Warehouse" style="width:auto"></select><select id="acSel" style="width:auto;max-width:300px" aria-label="Aircraft"></select></div>
@@ -81,6 +92,6 @@ details>summary{cursor:pointer;font-weight:600;font-size:13.5px;padding:4px 0}tr
 <script src="vendor/leaflet/leaflet.js"></script>
 <script src="data/airports.js"></script>
 <script src="data/pharma.js"></script><script src="data/stock.js"></script><script src="data/more.js"></script>
-<script src="app.js"></script>
+<script src="ops.js"></script><script src="app.js"></script>
 </body>
 </html>
