@@ -1,10 +1,10 @@
 {
   "applicationId": "uk.co.embergroup.pharma",
-  "version": "1.2.0",
-  "displayVersion": "0.03",
+  "version": "1.2.1",
+  "displayVersion": "0.04",
   "resourcesURL": "https://raw.githubusercontent.com/JRCZ97/Ember-Pharma/main/update/resources.neu",
-  "size": 1838351,
-  "sha256": "700f163115c5a577967af7c2b4937e45912f86d3c3660cbffebd51f708fcd147",
-  "notes": "Basel warehouse, live map and flights that complete from your landing",
+  "size": 1838839,
+  "sha256": "72af55814d83ff6e0aab149574cddda6b00da28942aa8c5651715eb785915f8f",
+  "notes": "Version number in the sidebar",
   "released": "2026-12-22"
 }

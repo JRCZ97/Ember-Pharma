@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.04
+
+- The version number now shows at the bottom of the sidebar on every page. Press it to go to Settings and updates.
+
 ## 0.03
 
 - **Basel warehouse.** A second warehouse beside Novartis, already stocked and with its own stock levels, lorries and space. Choose the warehouse at the top of the window or when you plan a run. Orders show when the other one is nearer.
