@@ -1,10 +1,10 @@
 {
   "applicationId": "uk.co.embergroup.pharma",
-  "version": "1.6.0",
-  "displayVersion": "0.08",
+  "version": "1.7.0",
+  "displayVersion": "0.09",
   "resourcesURL": "https://raw.githubusercontent.com/JRCZ97/Ember-Pharma/main/update/resources.neu",
-  "size": 1946388,
-  "sha256": "e8c830124d5d18a26a445c4f33b345ac79dfff3ec1610c68583d0eb9e80edd71",
-  "notes": "0.08: crews keep working while you're away, a flight log and average landing for each aircraft",
+  "size": 1947376,
+  "sha256": "e2073c9b8404caf753112a066c3c0f9d0d82084baac13538da46d00324fc99d4",
+  "notes": "0.09: the Contracts page lists every aircraft's contracts",
   "released": "2026-12-23"
 }

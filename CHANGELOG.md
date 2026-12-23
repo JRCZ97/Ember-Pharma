@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.09
+
+- **Contracts page** now lists the contracts for every aircraft, so it matches the number in the menu. Each one shows its aircraft, and you can filter to just one.
+- Contracts are withdrawn by themselves once their aircraft has moved somewhere else.
+
 ## 0.08
 
 - **Crews keep working while you're away.** With the app closed or your computer off, they carry on flying, resting and taking the next contract or warehouse order, for up to three days. After that they stand down, unpaid, until you're back.
