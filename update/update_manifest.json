@@ -1,10 +1,10 @@
 {
   "applicationId": "uk.co.embergroup.pharma",
-  "version": "1.10.0",
-  "displayVersion": "0.12",
+  "version": "1.11.0",
+  "displayVersion": "0.13",
   "resourcesURL": "https://raw.githubusercontent.com/JRCZ97/Ember-Pharma/main/update/resources.neu",
-  "size": 2028632,
-  "sha256": "48ec7bd95240588b5469b80637e7a9af951113763c70d7573f440a902b94b558",
-  "notes": "Pandemics, executives and return loads",
+  "size": 2037290,
+  "sha256": "8e78fc0c33a699407b322716b8faa330a66e85f6f8bda0fd4fba4c0f605c2bae",
+  "notes": "Charter Ember Aviation for any order",
   "released": "2026-12-23"
 }

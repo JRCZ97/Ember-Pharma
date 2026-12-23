@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.13
+
+- **Charter Ember Aviation.** With Ember Aviation 0.23 on the same PC, any order can go by charter instead of on your own aircraft. The goods leave the warehouse, Ember Aviation flies them, and you pay its fee when they arrive. Until it takes the flight, you can take the order back.
+- **Ember Aviation on the Overview.** Its account, results and latest flights.
+
 ## 0.12
 
 - **Pandemic.** Once in a long while a new disease spreads through 18 countries over three weeks of real time. Hospitals run short, makers close and borders shut to passengers. After about a week a vaccine arrives, and you decide who gets it first. Crews can fly it while you're away. You can start one yourself, or turn them off.
