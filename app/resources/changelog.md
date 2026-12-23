@@ -1,5 +1,13 @@
 # Changelog
 
+## 0.08
+
+- **Crews keep working while you're away.** With the app closed or your computer off, they carry on flying, resting and taking the next contract or warehouse order, for up to three days. After that they stand down, unpaid, until you're back.
+- **While you were away.** When you open the app, a summary shows what each crew flew, their landings, what they earned and what they were paid. The last one stays on the Crews page.
+- **A flight log for each aircraft.** Open it from the Aircraft page: every flight, who flew it, its time, landing rate and score, with documents and an export.
+- **Average landing rate** for each aircraft, with its softest and hardest landing, a chart of the last 60, and your landings compared with your crews'.
+- **Flights page** now shows only what's booked or in the air. Completed flights move to the aircraft's log.
+
 ## 0.07
 
 - **HB-JFQ** joins the Novartis fleet: a Falcon 8X based at Basel.
