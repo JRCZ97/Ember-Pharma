@@ -1,5 +1,14 @@
 # Changelog
 
+## 0.10
+
+- **Maintenance.** Hours and landings now wear each aircraft. Line checks, tyres and brakes, and main checks fall due, and an aircraft can't be booked again until the work is done. Firm landings wear the tyres faster, and one over 500 fpm needs an inspection.
+- Faults turn up now and then, more often when a check is close. You have 15 flying hours to fix them, alone or along with a check.
+- Jobs done together share the hangar time, and a second shift halves it for 60% more. Main checks need one of your warehouses or the aircraft's home. Crews get their own aircraft checked, also while you're away.
+- **Emergencies.** Now and then, while the app is open, a hospital needs something within hours. You see when every aircraft could get there, and can take one off a job it hasn't started. Each call you answer in time adds to the next fee.
+- **Sanofi at Le Bourget.** Eight Sanofi medicines, including a second insulin, a high-dose flu vaccine and a rabies vaccine. You can make them under licence in a factory at Le Bourget.
+- Stock from a maker beside the warehouse, Novartis at Basel and Sanofi at Le Bourget, now arrives by road within the hour.
+
 ## 0.09
 
 - **Contracts page** now lists the contracts for every aircraft, so it matches the number in the menu. Each one shows its aircraft, and you can filter to just one.

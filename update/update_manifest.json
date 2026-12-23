@@ -1,10 +1,10 @@
 {
   "applicationId": "uk.co.embergroup.pharma",
-  "version": "1.7.0",
-  "displayVersion": "0.09",
+  "version": "1.8.0",
+  "displayVersion": "0.10",
   "resourcesURL": "https://raw.githubusercontent.com/JRCZ97/Ember-Pharma/main/update/resources.neu",
-  "size": 1947376,
-  "sha256": "e2073c9b8404caf753112a066c3c0f9d0d82084baac13538da46d00324fc99d4",
-  "notes": "0.09: the Contracts page lists every aircraft's contracts",
+  "size": 1976143,
+  "sha256": "1733db1549f5044482d2a8f7e25f5015ddd2d5ab20ca64e1380d3330c9f108f5",
+  "notes": "Maintenance, emergencies and Sanofi at Le Bourget",
   "released": "2026-12-23"
 }
