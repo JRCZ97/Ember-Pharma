@@ -1,10 +1,10 @@
 {
   "applicationId": "uk.co.embergroup.pharma",
-  "version": "1.9.0",
-  "displayVersion": "0.11",
+  "version": "1.10.0",
+  "displayVersion": "0.12",
   "resourcesURL": "https://raw.githubusercontent.com/JRCZ97/Ember-Pharma/main/update/resources.neu",
-  "size": 1996478,
-  "sha256": "289180b31adaad4b48f51c99be67bad5d529088a30cbe22ee4a99024a609f374",
-  "notes": "Loans, credit rating, regional offices and buying aircraft",
+  "size": 2028632,
+  "sha256": "48ec7bd95240588b5469b80637e7a9af951113763c70d7573f440a902b94b558",
+  "notes": "Pandemics, executives and return loads",
   "released": "2026-12-23"
 }

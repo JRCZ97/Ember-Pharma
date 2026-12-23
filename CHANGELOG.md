@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.12
+
+- **Pandemic.** Once in a long while a new disease spreads through 18 countries over three weeks of real time. Hospitals run short, makers close and borders shut to passengers. After about a week a vaccine arrives, and you decide who gets it first. Crews can fly it while you're away. You can start one yourself, or turn them off.
+- **Executives.** Named passengers from the companies you fly for. Each likes two things, such as soft landings or a favourite aircraft, and you find out by flying them. Loyal ones leave a thank-you, bring more work and get their company to pay more. Unhappy ones go elsewhere for a while.
+- **Return loads.** When a flight would go empty, choose something to carry from up to three loads. It doesn't change the route. Crews pick the best-paid one, and fragile loads pay less after a hard landing.
+
 ## 0.11
 
 - **Bank and growth**, a new page under Company. Your credit rating, from D to A+, follows your results, your debt, your payments and the quality of your flying. It decides how much you can borrow and at what rate.
