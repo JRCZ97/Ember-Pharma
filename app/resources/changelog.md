@@ -1,5 +1,13 @@
 # Changelog
 
+## 0.11
+
+- **Bank and growth**, a new page under Company. Your credit rating, from D to A+, follows your results, your debt, your payments and the quality of your flying. It decides how much you can borrow and at what rate.
+- **Loans** over 3 to 24 months, paid weekly or monthly. Payments come out by themselves, and you can pay a loan off early. Missed payments add a charge and hurt the rating.
+- **Regional offices** in Boston, Dubai, Singapore, São Paulo, Johannesburg and Tokyo. Each comes with a stocked warehouse, better delivery fees nearby, and its own extra, such as cheaper fuel or better-paid contracts.
+- **Buy your aircraft.** Buying out a lease cuts the cost of flying it by a quarter. You can sell it and lease it back whenever you like.
+- **Fixed:** the app could open to a blank window saying "cannot connect with the framework core" if another copy hadn't finished closing. The new window now waits for it and opens normally.
+
 ## 0.10
 
 - **Maintenance.** Hours and landings now wear each aircraft. Line checks, tyres and brakes, and main checks fall due, and an aircraft can't be booked again until the work is done. Firm landings wear the tyres faster, and one over 500 fpm needs an inspection.
